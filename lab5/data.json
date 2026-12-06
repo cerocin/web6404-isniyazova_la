@@ -1,0 +1,48 @@
+{
+  "/courses": {
+    "get": [
+      {
+        "type": "ExamCourse",
+        "title": "Математика",
+        "level": "Продвинутый",
+        "months": 6,
+        "price": 12000,
+        "examType": "ЕГЭ",
+        "img": "images/course1.jpg"
+      },
+      {
+        "type": "ExamCourse",
+        "title": "Физика",
+        "level": "Базовый",
+        "months": 4,
+        "price": 8000,
+        "examType": "ОГЭ",
+        "img": "images/course2.jpg"
+      },
+      {
+        "type": "ExamCourse",
+        "title": "Информатика",
+        "level": "Продвинутый",
+        "months": 5,
+        "price": 10000,
+        "examType": "ЕГЭ",
+        "img": "images/course3.jpg"
+      },
+      {
+        "type": "IntensiveCourse",
+        "title": "Математика",
+        "level": "Интенсив",
+        "months": 2,
+        "price": 7000,
+        "examType": "ЕГЭ",
+        "img": "images/course4.jpg"
+      }
+    ]
+  },
+  "/applications": {
+    "post": {
+      "status": "ok",
+      "message": "Заявка принята сервером"
+    }
+  }
+}
